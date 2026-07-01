@@ -61,8 +61,3 @@ http://localhost:4000
 
 ---
 
-## Running Tests
-
-```bash
-npm test
-```
